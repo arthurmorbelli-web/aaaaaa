@@ -1,0 +1,22 @@
+<h1>gerador de links de wpp</h1>
+
+<input type="number" id="numero" placeholder="digite seu numero 5548999999999">
+
+<button onclick="gerarLink()">Gerar Link</button>
+
+<div id="link"></div>
+
+<script>
+    function gerarLink() {
+        let numero = document.getElementById('numero').value
+
+        let link = document.getElementById('link')
+
+        if (numero.length < 13) {
+            alert('numero invalido')
+        }
+        link.innerHTML = '<h1>' + 'https://wa.me/'+ numero + '</h1>'
+
+        
+    }
+</script>
